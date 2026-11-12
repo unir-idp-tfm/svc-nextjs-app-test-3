@@ -1,0 +1,12 @@
+site_name: nextjs-app-test-3
+site_description: "NextJS APP TEST 3"
+repo_url: https://github.com/unir-idp-tfm/svc-nextjs-app-test-3
+edit_uri: edit/main/docs/
+
+nav:
+  - Inicio: index.md
+  - Desarrollo: desarrollo.md
+  - Despliegue: despliegue.md
+
+plugins:
+  - techdocs-core
